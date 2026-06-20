@@ -1,0 +1,649 @@
+
+:root{
+    --main-color:#D7FF00;
+    
+
+}
+body{
+    font-family: "Chakra Petch", sans-serif !important;
+}
+h1 , h2, h3{
+    font-family: "Days One", sans-serif   !important;
+}
+h4{
+    font-family: "Chakra Petch", sans-serif;
+}
+.text-color{
+    color:var(--main-color);
+}
+.back-color{
+    background-color: #0f1115;
+}
+::selection {
+    background-color: #D9FF30; 
+    color: #000;               
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    color:var(--main-color);
+}
+.nav-link:focus, .nav-link:hover{
+    color:var(--main-color);
+}
+.btn-shine {
+  position: relative;
+  overflow: hidden; 
+  background-color: #D9FF30; 
+  color: #000; 
+  border: none;
+  border-radius: 12px; 
+  transition: all 0.3s ease;
+}
+.btn-shine:hover {
+  background-color: #c4e62b;
+  color: #000;
+}
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -100%; 
+  width: 50%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.4); 
+  transform: rotate(30deg);
+  transition: none;
+}
+.btn-shine:hover::after {
+  left: 120%;
+  transition: all 0.6s ease;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.85)), 
+                url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+
+
+
+.btn-outline-shine {
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+  color: #D9FF30;
+  border: 2px solid #D9FF30;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-shine::after {
+  content: "";
+  position: absolute;
+  top: -50%; left: -100%;
+  width: 50px; height: 200%;
+  background: rgba(217, 255, 48, 0.4);
+  transform: rotate(25deg);
+}
+
+.btn-outline-shine:hover::after {
+  left: 120%;
+  transition: all 0.6s ease-in-out;
+}
+
+
+.hero-card-wrapper {
+    border: 5px solid #D9FF30;
+    border-radius: 28px;       
+    box-shadow: 0 0 20px rgba(217, 255, 48, 0.2);
+}
+
+.image-container {
+    border: none;
+    padding: 0;
+    border-radius: 23px;
+    overflow: hidden;
+}
+
+.main-hero-img {
+    width: 100%;
+    height: 400px; 
+    object-fit: cover; 
+    display: block;
+}
+
+.stats-badge {
+    background-color: #0f1115;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 15px 25px;
+    min-width: 200px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+    z-index: 10;
+}
+
+.badge-text { 
+    font-size: 11px; 
+    letter-spacing: 1px; 
+}
+.text-primary-color, .text-color { 
+    color: #D9FF30; 
+}
+
+.neon-line-title {
+    position: relative;
+    color: #D9FF30; 
+    letter-spacing: 3px;
+    font-size: 1.2rem;
+    padding: 0 40px; 
+}
+
+
+.neon-line-title::before,
+.neon-line-title::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 120px; 
+    height: 2px;   
+    transform: translateY(-50%);
+    box-shadow: 0 0 10px rgba(217, 255, 48, 0.8); /* The neon glow */
+}
+
+
+.neon-line-title::before {
+    right: 100%; 
+    background: linear-gradient(to left, #D9FF30, rgba(217, 255, 48, 0));
+}
+
+
+.neon-line-title::after {
+    left: 100%; 
+    background: linear-gradient(to right, #D9FF30, rgba(217, 255, 48, 0));
+}
+
+.game-card {
+    
+    border: 3px solid transparent; 
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+    position: relative;
+    
+
+}
+.game-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    height: 120px; 
+   
+    background: linear-gradient(to top, rgba(217, 255, 48, 0.5), transparent);
+    
+    opacity: 0; 
+    transition: opacity 0.4s ease;
+    pointer-events: none; 
+    z-index: 1; 
+}
+
+
+.game-card:hover::after {
+    opacity: 1;
+}
+.game-card:hover {
+    border-color: #D9FF30;
+    box-shadow: 0 0 20px rgba(211, 248, 44, 0.904);
+}
+
+
+.game-card img {
+    height: 380px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.game-card:hover img {
+    transform: scale(1.08);
+    
+}
+
+.border-shine {
+    border: 3px solid #D9FF30;
+    box-shadow: 0 0 20px rgba(211, 248, 44, 0.904);
+}
+.title-overlay {
+    position: absolute;
+    z-index: 5;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+   
+    transform: translateY(20px); 
+    background: linear-gradient(transparent); 
+}
+.game-card:hover .title-overlay {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+.badge-overlay {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    transform: translateY(-10px);
+}
+
+
+.game-card:hover .badge-overlay {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.game-card:hover .title-overlay {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.btn-nav {
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2); 
+    color: white; 
+    transition: all 0.3s ease;
+}
+
+
+.btn-nav:hover {
+    border-color: #D9FF30;
+    color: #D9FF30;
+    box-shadow: 0 0 15px rgba(217, 255, 48, 0.4);
+    transform: scale(1.1); 
+}
+
+
+.btn-nav:hover i {
+    color: #D9FF30;
+}
+
+
+.btn-nav:focus {
+    box-shadow: 0 0 15px rgba(217, 255, 48, 0.4);
+    border-color: #D9FF30;
+}
+
+
+.btn-shine-outline {
+    position: relative;
+    overflow: hidden;
+    background: transparent;
+    color: #D9FF30;
+    border: 2px solid #D9FF30;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-shine-outline::after {
+    content: "";
+    position: absolute;
+    top: -50%; 
+    left: -100%;
+    width: 60px; height: 200%;
+    background: #D9FF30;
+    transform: rotate(25deg);
+}
+
+.btn-shine-outline:hover::after {
+    left: 130%;
+    transition: all 0.6s ease-in-out;
+}
+
+.btn-shine-outline:hover {
+    background-color: #D9FF30;
+    color: #000;
+}
+
+
+.carousel-control-prev, .carousel-control-next {
+    display: none; 
+}
+.service-card {
+   
+    border: 1px solid gray;
+    transition: all 0.3s ease;
+    aspect-ratio: 1 / 1.1; 
+    
+}
+.service-card::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: #D9FF30;
+    top: -30px; 
+    left: -30px;
+    opacity: 0;
+    clip-path: polygon(0 0, 100% 0, 0 100%); 
+    transition: all 0.4s ease;
+}
+.service-card::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: #D9FF30;
+    bottom: -30px; 
+    right: -30px;
+    opacity: 0;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%); 
+    transition: all 0.4s ease;
+}
+.service-card:hover {
+    border-color: #D9FF30;
+    
+    box-shadow: 0 5px 15px rgba(217, 255, 48, 0.1);
+}
+.service-card:hover::before {
+    top: 8px;
+    left: 8px;
+    opacity: 1;
+}
+
+.service-card:hover::after {
+    bottom: 8px;
+    right: 8px;
+    opacity: 1;
+}
+.service-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #1a1d23;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+.game-service-card:hover .service-icon-box {
+    transform: scale(1.1);
+}
+
+.service-card-img {
+    aspect-ratio: 1 / 1.1;
+    border: 2px solid transparent;
+}
+
+.service-card-img:hover {
+    border-color: #D9FF30;
+}
+
+
+.services-card p{
+    font-family: "Days One", sans-serif;
+
+
+}
+
+.anime{
+   border-color: #D9FF30 !important;
+   box-shadow: 0 0 15px #D9FF30;
+   border-width: 2px !important; 
+}
+.partners-radial-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    height: 350px;
+    background: radial-gradient(circle, rgba(217, 255, 48, 0.2) 0%, transparent 70%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.partners-viewport {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    z-index: 5;
+}
+
+
+.partners-viewport .row.flex-nowrap {
+    width: max-content;
+    display: flex;
+}
+
+.logo-card {
+    width: 140px;
+    height: 140px;
+    background-color: #121418;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 0 !important; 
+    overflow: hidden; 
+    display: block !important; ;
+}
+.logo-card img{
+     width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; 
+    display: block;
+}
+
+
+
+
+.track-left {
+    animation: slide-left 40s linear infinite;
+}
+
+
+.track-right {
+    animation: slide-right 40s linear infinite;
+}
+
+@keyframes slide-left {
+    0% { 
+        transform: translateX(0); 
+    }
+    100% { 
+        transform: translateX(-25%); 
+    }
+}
+
+@keyframes slide-right {
+    0% { 
+        transform: translateX(-25%); 
+    }
+    100% { 
+        transform: translateX(0); 
+    }
+}
+.partners-viewport:hover .row {
+    animation-play-state: paused;
+}
+.team-card {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+
+.team-img {
+    filter: grayscale(100%);
+    display: block;
+    height: 420px; 
+    object-fit: cover;
+}
+.team-img-color {
+    height: 420px;
+    object-fit: cover;
+    filter: grayscale(0%);
+    clip-path: inset(100% 0 0 0); 
+    transition: clip-path 0.6s ease-in-out, transform 0.6s ease;
+    z-index: 2;
+}
+
+.team-card:hover .team-img-color {
+    clip-path: inset(0 0 0 0); 
+    transform: scale(1.05);    
+}
+
+
+
+.team-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.95) 10%, transparent 100%);
+    z-index: 10;
+}
+
+
+.side-name {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 900;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    z-index: 11;
+    transition: color 0.3s;
+}
+
+.team-card:hover .side-name {
+    color: #D9FF30;
+}
+
+
+
+
+
+.contact-us{
+    background-color:oklch(21% .034 264.665);
+}
+.contact-card, .form-container {
+    background-color: #222b3a; 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.contact-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #D9FF30;
+    color: #000;
+    border-radius: 50%;
+    font-size: 1.5rem;
+}
+.community-card {
+    background: linear-gradient(135deg, #D9FF30 0%, #4ae34a 100%);
+    
+}
+.community-card h3{
+    color: #000;
+}
+.social-circle {
+    width: 45px;
+    height: 45px;
+    background-color: #111;
+    color: #D7FF00;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.social-circle:hover {
+    background-color:   #1a2412 ; 
+    color: #D9FF30 ; 
+    box-shadow: 0 0 15px rgba(217, 255, 48, 0.3);
+    
+   
+}
+
+.custom-input {
+    background-color: #2d384a ;
+    border: 1px solid #3d4a5e ;
+    color: #fff ;
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+.custom-input:focus {
+    background-color: #2d384a; 
+    color: #fff;               
+    border-color: #D9FF30 ;                
+    box-shadow: 0 0 0 0.25rem rgba(217, 255, 48, 0.25) !important; 
+}
+
+.custom-input::placeholder {
+    color: #6c757d;
+}
+textarea.custom-input {
+    resize: none;
+}
+
+.form-check-input:checked {
+    background-color: #D9FF30;
+    border-color: #D9FF30;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #adb5bd; 
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+
+.footer-links a:hover {
+    color: #D9FF30 !important;
+   
+}
+
+
+.footer-socials a {
+    color: #fff;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #D9FF30 !important;
+    
+}
+
+
+.bottom-links a {
+    text-decoration: none;
+    color: #adb5bd;
+    transition: color 0.3s;
+}
+
+.bottom-links a:hover {
+    color: #D9FF30;
+}
+.fw-black { 
+    font-weight: 900; 
+}
+
+
+@media (max-width: 780px) {
+    .main-hero-img {
+        height: 250px; 
+    }
+    .hero-card-wrapper {
+        border-width: 3px; 
+    }
+    .stats-badge {
+        min-width: 170px;
+        padding: 10px 15px;
+    }
+    .badge-num { 
+        font-size: 1.2rem; 
+    }
+    
+}
